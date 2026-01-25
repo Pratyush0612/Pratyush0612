@@ -7,11 +7,11 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pratyush0612&label=Total+Profile+views&color=red&style=for-the-badge" alt="pratyush0612" /> </p>
 
 <!--![](https://komarev.com/ghpvc/?username=your-github-username&style=flat-square)-->
- 🔭  I’m currently working on **Machine Learning projects**
+ 🔭  I’m currently working on **Full Stack Projects**
 
- 🌱  I’m currently learning **C++**
+ 🌱  I’m currently learning **System Design**
 
- 💬  Ask me about **C++,ML,Web Dev**
+ 💬  Ask me about **C++,Full Stack Development, System Design**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
