@@ -1,82 +1,215 @@
-<!-- <h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35px">, I'm Pratyush Tyagi</h1> -->
-![logo](https://github.com/Pratyush0612/Pratyush0612/blob/main/Github%20banner%20new.jpg)
-<h1 align ="center">Hey<img src="https://em-content.zobj.net/source/microsoft-teams/363/waving-hand_1f44b.png" width ="45"/> I'm Pratyush Tyagi</h1>
-<img align="right" width = "390" src= "Gitimg.gif" >
+
+<!-- ===================================================== -->
+<!--                    HERO / BANNER                       -->
+<!-- ===================================================== -->
 
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pratyush0612&label=Total+Profile+views&color=red&style=for-the-badge" alt="pratyush0612" /> </p>
+<div align="center">
 
-<!--![](https://komarev.com/ghpvc/?username=your-github-username&style=flat-square)-->
- 🔭  I’m currently working on **Full Stack Projects**
+<a href="https://github.com/Pratyush0612">
 
- 🌱  I’m currently learning **System Design**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:050816,15:101735,35:312E81,55:6D28D9,75:4F46E5,100:0891B2&text=PRATYUSH%20TYAGI&fontSize=62&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEER%20%20%2F%20%20FULL%20STACK%20DEVELOPER&descSize=15&descAlignY=60&animation=twinkling&stroke=818CF8&strokeWidth=1"/>
 
- 💬  Ask me about **C++,Full Stack Development, System Design**
+</a>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/pratyush tyagi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pratyush tyagi" height="30" width="40" /></a>
-<a href="https://medium.com/pratyush" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="pratyush" height="30" width="40" /></a>
-<!-- <a href="https://www.codechef.com/users/pratyush0612" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="pratyush0612" height="30" width="40" /></a> -->
-<a href="https://www.hackerrank.com/profile/pratyush_tyagi_1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="pratyush12" height="30" width="40" /></a>
-<!-- <a href="https://www.hackerrank.com/profile/pratyush_tyagi_1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@pratyush06" height="30" width="40" /></a> -->
- 
-</p>
+<br/>
 
-<h3 align="left">Languages and Tools:</h3>  
-<div align="left">
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
-   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" /> 
-  <img src="https://cdn.simpleicons.org/firebase/FFCA28" height="40" alt="firebase logo"  />
-  <img width="12" /> 
-  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="flask logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/pandas/150458" height="40" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuetify/vuetify-original.svg" height="40" alt="vuetify logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
-  <img width="12" />
- 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+experiences%2C+not+just+applications.;Engineering+ideas+into+reality.;Curious+mind.+Creative+engineering.;Think+%E2%80%A2+Build+%E2%80%A2+Evolve."/>
+
+<br/><br/>
+
+<a href="https://github.com/Pratyush0612">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </div>
 
 
-<h3 align="left">:chart_with_upwards_trend:Github Stats...</h3> 
+<br/>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pratyush0612&hide_progress=true&theme=neon)
+<!-- ===================================================== -->
+<!--                 BEYOND THE CODE                        -->
+<!-- ===================================================== -->
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pratyush0612&theme=neon" alt="pratyush0612" /></p>
+<table width="100%">
+<tr>
+<td width="58%" valign="middle">
 
-![Pratyush's GitHub stats](https://github-readme-stats.vercel.app/api?username=pratyush0612&show_icons=true&theme=neon)
+<img src="https://img.shields.io/badge/01-ABOUT%20MY%20APPROACH-8B5CF6?style=flat-square"/>
 
+# Beyond the code.
+
+I enjoy the process of turning an idea into something people can actually use.
+
+Whether it's crafting an intuitive interface, engineering application workflows, or figuring out how different systems fit together — I'm drawn to the details that make software work beautifully.
+
+I believe good engineering isn't just about writing code. It's about understanding problems, making thoughtful decisions, and building things that last.
+
+</td>
+
+<td width="42%" valign="middle" align="center">
+
+<img src="https://img.shields.io/badge/CURRENTLY%20IN%20MY%20WORLD-111827?style=for-the-badge&logo=probot&logoColor=67E8F9"/>
+
+<br/><br/>
+
+**01 / BUILDING**
+
+Web & desktop applications
+
+<br/>
+
+**02 / EXPLORING**
+
+System Design & Architecture
+
+<br/>
+
+**03 / INTERESTED IN**
+
+Product Engineering
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ALWAYS%20LEARNING-22D3EE?style=flat-square&logoColor=black"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ===================================================== -->
+<!--                     TOOLBOX                            -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/02-TECHNOLOGY%20STACK-8B5CF6?style=flat-square"/>
+
+# The creative toolkit.
+
+<sub>A FEW OF THE TOOLS I USE TO BUILD THINGS</sub>
+
+<br/><br/>
+
+<table width="100%">
+<tr>
+<td align="center" width="50%" valign="middle">
+
+### ◈ LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=js,ts,cpp,python&theme=dark"/>
+
+</td>
+<td align="center" width="50%" valign="middle">
+
+### ◈ FRONTEND
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css&theme=dark"/>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="middle">
+
+### ◈ BACKEND & DATABASE
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,sqlite&theme=dark"/>
+
+</td>
+<td align="center" width="50%" valign="middle">
+
+### ◈ TOOLS & TESTING
+
+<img src="https://skillicons.dev/icons?i=electron,git,github,vitest,playwright&theme=dark"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+</div>
+
+<!-- ===================================================== -->
+<!--                  ENGINEERING DNA                       -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/03-ENGINEERING%20DNA-06B6D4?style=flat-square"/>
+
+# What drives the build.
+
+<sub>MORE THAN JUST THE TECHNOLOGIES</sub>
+
+<br/><br/>
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="33%" align="center" valign="top">
+
+<h2>⌘</h2>
+
+### SYSTEMS
+
+Understanding how components, services and data come together.
+
+</td>
+<td width="34%" align="center" valign="top">
+
+<h2>✳</h2>
+
+### EXPERIENCE
+
+Building intuitive interfaces and meaningful interactions.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<h2>◈</h2>
+
+### ENGINEERING
+
+Thinking about reliability, maintainability and better solutions.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ===================================================== -->
+<!--                     CONNECT                            -->
+<!-- ===================================================== -->
+
+<div align="center">
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B5CF6,30:6366F1,60:22D3EE,100:8B5CF6"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3500&pause=1200&color=8B5CF6&center=true&vCenter=true&width=500&lines=THINK+DIFFERENTLY.;BUILD+INTENTIONALLY.;KEEP+EVOLVING."/>
+
+<br/>
+
+### Thanks for stopping by. ✦
+
+<sub>ALWAYS BUILDING SOMETHING NEW.</sub>
+
+<br/><br/>
+
+<a href="https://github.com/Pratyush0612">
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-17172C?style=for-the-badge&logo=github&logoColor=67E8F9"/>
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:080B16,25:312E81,55:6D28D9,80:4F46E5,100:0891B2&animation=twinkling"/>
+
+</div>
